@@ -1,5 +1,9 @@
 # TerraScope Mars — Jezero Explorer
 
+**Official project page:** https://lokeshsaravanan.work/projects/terrascope.html  
+**Portfolio:** https://lokeshsaravanan.work/
+
+
 ## Assumptions and scope
 This update implements Bunny's proposed 3D Mars exploration experience with mock data. The default screen is Mars; the prior Earth prototype remains at `/earth.html` with its original documentation in EARTH_README.md. No real Mars data, satellite imagery, or authoritative safety model is connected.
 
